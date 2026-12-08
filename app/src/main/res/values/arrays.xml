@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ward_options">
+        <item>Outpatient</item>
+        <item>Maternity</item>
+        <item>Paediatrics</item>
+        <item>Surgical</item>
+    </string-array>
+</resources>
